@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="212" viewBox="0 0 488 212" role="img" aria-label="draw-your-data">
+  <rect x="0.5" y="0.5" width="487" height="211" rx="12" fill="#11161e" stroke="#232c3b" stroke-width="1"/>
+  <!-- Corner precision ticks -->
+  <path d="M10 17 V10 H17 M471 202 H478 V195" fill="none" stroke="#34d399" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Top telemetry header -->
+  <text x="22" y="30" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#34d399" letter-spacing="0.6">01 / SCIENTIFIC VIZ</text>
+  <rect x="278" y="19" width="46" height="16" rx="8" fill="#0f2d24" stroke="#1f4d3f" stroke-width="0.8"/>
+  <circle cx="287" cy="27" r="2.3" fill="#34d399"/>
+  <text x="294" y="30.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#34d399">LIVE</text>
+
+  <!-- Project Title -->
+  <text x="22" y="61" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3" letter-spacing="-0.3">draw-your-data</text>
+
+  <!-- Concise Indonesian Summary -->
+  <text x="22" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.3" fill="#8b949e">
+    <tspan class="summary-line" x="22" dy="0">Aplikasi web 100% client-side untuk membuat</tspan>
+    <tspan class="summary-line" x="22" dy="18.5">grafik presentasi &amp; publikasi ilmiah (SVG,</tspan>
+    <tspan class="summary-line" x="22" dy="18.5">PNG HD, Vector PDF).</tspan>
+  </text>
+
+  <!-- Tech Stack Tags -->
+  <rect x="22" y="148" width="49" height="20" rx="5" fill="#161d27" stroke="#232c3b" stroke-width="0.8"/>
+  <text x="29" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8b949e">TS 97%</text>
+  <rect x="77" y="148" width="43" height="20" rx="5" fill="#161d27" stroke="#232c3b" stroke-width="0.8"/>
+  <text x="84" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8b949e">React</text>
+  <rect x="126" y="148" width="43" height="20" rx="5" fill="#161d27" stroke="#232c3b" stroke-width="0.8"/>
+  <text x="133" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8b949e">D3.js</text>
+  <rect x="175" y="148" width="37" height="20" rx="5" fill="#161d27" stroke="#232c3b" stroke-width="0.8"/>
+  <text x="182" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8b949e">Vite</text>
+  <rect x="218" y="148" width="43" height="20" rx="5" fill="#161d27" stroke="#232c3b" stroke-width="0.8"/>
+  <text x="225" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8b949e">Dexie</text>
+
+  <g aria-hidden="true">
+    <line x1="336" y1="22" x2="336" y2="162" stroke="#232c3b" stroke-width="1" stroke-dasharray="2 3"/>
+    <rect x="350" y="34" width="118" height="114" rx="7" fill="#161d27" stroke="#232c3b" stroke-width="0.8"/>
+    <path d="M364 56 H456 M364 78 H456 M364 100 H456 M364 122 H456" stroke="#1c2635" stroke-width="0.8"/>
+    <path d="M364 46 V134 H458" fill="none" stroke="#57606a" stroke-width="1"/>
+    <!-- Regression line -->
+    <line x1="368" y1="124" x2="452" y2="54" stroke="#34d399" stroke-width="1.2" stroke-dasharray="3 2" stroke-opacity="0.85"/>
+    <!-- Error bars + data points -->
+    <g stroke="#38bdf8" stroke-width="1" stroke-opacity="0.8">
+      <line x1="378" y1="108" x2="378" y2="124"/><line x1="375" y1="108" x2="381" y2="108"/><line x1="375" y1="124" x2="381" y2="124"/>
+      <line x1="398" y1="90" x2="398" y2="108"/><line x1="395" y1="90" x2="401" y2="90"/><line x1="395" y1="108" x2="401" y2="108"/>
+      <line x1="418" y1="74" x2="418" y2="90"/><line x1="415" y1="74" x2="421" y2="74"/><line x1="415" y1="90" x2="421" y2="90"/>
+      <line x1="439" y1="54" x2="439" y2="72"/><line x1="436" y1="54" x2="442" y2="54"/><line x1="436" y1="72" x2="442" y2="72"/>
+    </g>
+    <circle cx="378" cy="116" r="2.8" fill="#34d399"/>
+    <circle cx="398" cy="99" r="2.8" fill="#34d399"/>
+    <circle cx="418" cy="82" r="2.8" fill="#34d399"/>
+    <circle cx="439" cy="63" r="2.8" fill="#34d399"/>
+    <text x="357" y="45" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="6.8" fill="#57606a">SVG · 300 DPI</text>
+    <text x="456" y="143" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="6.8" fill="#34d399">R² = 0.98</text>
+  </g>
+
+  <!-- Bottom Telemetry Bar -->
+  <line x1="22" y1="178" x2="466" y2="178" stroke="#232c3b" stroke-width="0.8"/>
+  <text x="22" y="196" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#57606a">697 KB  ·  v0.4.0</text>
+  <text x="466" y="196" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#8b949e">draw-your-data.vercel.app  ↗</text>
+</svg>

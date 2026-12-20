@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="212" viewBox="0 0 336 212" role="img" aria-label="nafis-jaya-accu">
+  <rect x="0.5" y="0.5" width="335" height="211" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <!-- Corner precision ticks -->
+  <path d="M10 17 V10 H17 M319 202 H326 V195" fill="none" stroke="#059669" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Top telemetry header -->
+  <text x="22" y="30" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#059669" letter-spacing="0.6">03 / WEB PRODUK</text>
+  <rect x="268" y="19" width="46" height="16" rx="8" fill="#d1fae5" stroke="#a7f3d0" stroke-width="0.8"/>
+  <circle cx="277" cy="27" r="2.3" fill="#059669"/>
+  <text x="284" y="30.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#059669">LIVE</text>
+
+  <!-- Project Title -->
+  <text x="22" y="61" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2328" letter-spacing="-0.3">nafis-jaya-accu</text>
+
+  <!-- Concise Indonesian Summary -->
+  <text x="22" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.3" fill="#57606a">
+    <tspan class="summary-line" x="22" dy="0">Web bisnis &amp; katalog panduan aki</tspan>
+    <tspan class="summary-line" x="22" dy="18.5">Surabaya-Sidoarjo dengan peta</tspan>
+    <tspan class="summary-line" x="22" dy="18.5">Leaflet dan alur WhatsApp.</tspan>
+  </text>
+
+  <!-- Tech Stack Tags -->
+  <rect x="22" y="148" width="72" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="29" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">TypeScript</text>
+  <rect x="100" y="148" width="55" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="107" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">Next.js</text>
+  <rect x="161" y="148" width="55" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="168" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">Leaflet</text>
+  <rect x="222" y="148" width="60" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="229" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">60f WebP</text>
+
+  
+
+  <!-- Bottom Telemetry Bar -->
+  <line x1="22" y1="178" x2="314" y2="178" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="22" y="196" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#8c959f">233 KB  ·  v1.0.0</text>
+  <text x="314" y="196" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#57606a">nafis-jaya-accu.vercel.app  ↗</text>
+</svg>

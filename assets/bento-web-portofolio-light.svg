@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="212" viewBox="0 0 488 212" role="img" aria-label="web-portofolio">
+  <rect x="0.5" y="0.5" width="487" height="211" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <!-- Corner precision ticks -->
+  <path d="M10 17 V10 H17 M471 202 H478 V195" fill="none" stroke="#059669" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Top telemetry header -->
+  <text x="22" y="30" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#059669" letter-spacing="0.6">04 / DIGITAL SPACE</text>
+  <rect x="278" y="19" width="46" height="16" rx="8" fill="#d1fae5" stroke="#a7f3d0" stroke-width="0.8"/>
+  <circle cx="287" cy="27" r="2.3" fill="#059669"/>
+  <text x="294" y="30.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#059669">LIVE</text>
+
+  <!-- Project Title -->
+  <text x="22" y="61" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2328" letter-spacing="-0.3">web-portofolio</text>
+
+  <!-- Concise Indonesian Summary -->
+  <text x="22" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.3" fill="#57606a">
+    <tspan class="summary-line" x="22" dy="0">Ruang digital &amp; portofolio personal</tspan>
+    <tspan class="summary-line" x="22" dy="18.5">interaktif dengan admin console real-time</tspan>
+    <tspan class="summary-line" x="22" dy="18.5">dan animasi kustom.</tspan>
+  </text>
+
+  <!-- Tech Stack Tags -->
+  <rect x="22" y="148" width="49" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="29" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">TS 95%</text>
+  <rect x="77" y="148" width="55" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="84" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">Next.js</text>
+  <rect x="138" y="148" width="60" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="145" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">Supabase</text>
+  <rect x="204" y="148" width="89" height="20" rx="5" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="211" y="161.2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a">Framer Motion</text>
+
+  <g aria-hidden="true">
+    <line x1="336" y1="22" x2="336" y2="162" stroke="#d0d7de" stroke-width="1" stroke-dasharray="2 3"/>
+    <rect x="350" y="34" width="118" height="114" rx="7" fill="#eef2f6" stroke="#d0d7de" stroke-width="0.8"/>
+    <path d="M366 56 H452 M366 80 H452 M366 104 H452 M366 128 H452" stroke="#dde4ec" stroke-width="0.75"/>
+    <path d="M380 46 V136 M408 46 V136 M436 46 V136" stroke="#dde4ec" stroke-width="0.75"/>
+    <path d="M376 116 L404 92 L426 102 L446 66" fill="none" stroke="#0284c7" stroke-width="1.3" stroke-opacity="0.85"/>
+    <path d="M404 92 L386 64 L446 66" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="2 2" stroke-opacity="0.8"/>
+    <circle cx="376" cy="116" r="3" fill="#0284c7"/>
+    <circle cx="404" cy="92" r="3.4" fill="#059669"/>
+    <circle cx="426" cy="102" r="2.6" fill="#d97706"/>
+    <circle cx="386" cy="64" r="2.6" fill="#059669"/>
+    <circle cx="446" cy="66" r="3.2" fill="#059669"/>
+    <text x="358" y="46" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="6.8" fill="#8c959f">UI · ADMIN · DB</text>
+    <text x="458" y="142" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="6.8" fill="#059669">ONLINE</text>
+  </g>
+
+  <!-- Bottom Telemetry Bar -->
+  <line x1="22" y1="178" x2="466" y2="178" stroke="#d0d7de" stroke-width="0.8"/>
+  <text x="22" y="196" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#8c959f">448 KB  ·  ACTIVE</text>
+  <text x="466" y="196" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#57606a">im-nafis.vercel.app  ↗</text>
+</svg>
